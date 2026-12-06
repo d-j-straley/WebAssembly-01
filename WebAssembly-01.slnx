@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WebAssembly-01/WebAssembly-01.Client/WebAssembly-01.Client.csproj" />
+  <Project Path="WebAssembly-01/WebAssembly-01/WebAssembly-01.csproj" />
+</Solution>
